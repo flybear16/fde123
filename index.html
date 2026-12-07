@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>FDE 123 - 前向部署工程师落地手册</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="description" content="FDE 落地方法沉淀：连锁养车门店 AI 巡检实施手册、巡检案例、mock 照片集">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <style>
+    :root {
+      --theme-color: #42b983;
+      --theme-color-secondary: #35495e;
+    }
+    .sidebar {
+      background-color: #f8f9fa;
+    }
+    .sidebar ul li a {
+      font-size: 14px;
+    }
+    .sidebar ul li.active>a {
+      color: var(--theme-color);
+      font-weight: bold;
+    }
+    .markdown-section h1 {
+      font-size: 2rem;
+      color: var(--theme-color-secondary);
+    }
+    .markdown-section h2 {
+      font-size: 1.5rem;
+      border-bottom: 1px solid #eaecef;
+      padding-bottom: 0.3rem;
+    }
+    .markdown-section h3 {
+      font-size: 1.25rem;
+    }
+    .markdown-section code {
+      background-color: #f6f8fa;
+      border-radius: 3px;
+    }
+    .markdown-section pre {
+      background-color: #f6f8fa;
+      border-radius: 6px;
+    }
+    .markdown-section blockquote {
+      border-left: 4px solid var(--theme-color);
+      background-color: #f8f9fa;
+      padding: 10px 15px;
+    }
+    .markdown-section table {
+      display: table;
+      width: 100%;
+    }
+    .markdown-section th {
+      background-color: var(--theme-color);
+      color: white;
+    }
+    .markdown-section tr:nth-child(2n) {
+      background-color: #f8f9fa;
+    }
+    .github-corner svg {
+      fill: var(--theme-color);
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script>
+    var EDIT_BRANCH = 'main'
+
+    window.$docsify = {
+      name: 'FDE 123',
+      repo: 'flybear16/fde123',
+      coverpage: true,
+      onlyCover: false,
+      loadSidebar: true,
+      loadNavbar: true,
+      // 页面里不以 / 开头的链接，按"当前页面所在目录"来算（和 GitHub 上一样）。
+      // 不开的话 Docsify 会把它们当成相对于站点根目录，子目录页面里的相对链接就会 404。
+      relativePath: true,
+      // 子目录里没有自己的导航文件。不加这两条的话，Docsify 每进一个子目录都先请求一次
+      // 该目录下的 _sidebar.md 和 _navbar.md，404 之后才回退到根目录。
+      alias: {
+        '/.*/_sidebar\\.md': '/_sidebar.md',
+        '/.*/_navbar\\.md': '/_navbar.md'
+      },
+      mergeNavbar: true,
+      maxLevel: 4,
+      subMaxLevel: 2,
+      search: {
+        maxAge: 86400000,
+        paths: 'auto',
+        placeholder: '搜索文档...',
+        noData: '未找到结果',
+        depth: 3,
+        hideOtherSidebarContent: false
+      },
+      copyCode: {
+        buttonText: '复制',
+        errorText: '复制失败',
+        successText: '已复制'
+      },
+      pagination: {
+        previousText: '上一页',
+        nextText: '下一页',
+        crossChapter: true,
+        crossChapterText: true
+      },
+      plugins: [
+        function(hook, vm) {
+          hook.beforeEach(function (html) {
+            var url = 'https://github.com/flybear16/fde123/blob/' + EDIT_BRANCH + '/' + vm.route.file
+            return '[:memo: 编辑文档](' + url + ')\n\n' + html
+          })
+        }
+      ]
+    }
+  </script>
+  <!-- Docsify v4 -->
+  <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+  <!-- Search -->
+  <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/search.min.js"></script>
+  <!-- Copy Code -->
+  <script src="//cdn.jsdelivr.net/npm/docsify-copy-code/dist/docsify-copy-code.min.js"></script>
+  <!-- Pagination -->
+  <script src="//cdn.jsdelivr.net/npm/docsify-pagination/dist/docsify-pagination.min.js"></script>
+  <!-- Emoji -->
+  <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/emoji.min.js"></script>
+  <!-- Image Zoom -->
+  <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/zoom-image.min.js"></script>
+</body>
+</html>

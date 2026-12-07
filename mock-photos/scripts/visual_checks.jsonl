@@ -1,0 +1,26 @@
+{"id": "EH-01_pos_a", "visual_check": "match", "codes_definite": ["EH-01"], "codes_possible": [], "remark": "油污约一平米，反光明显"}
+{"id": "EH-01_neg_a", "visual_check": "match", "codes_definite": [], "codes_possible": [], "remark": "地面干净"}
+{"id": "EH-01_boundary_a", "visual_check": "match", "codes_definite": [], "codes_possible": ["EH-01"], "remark": "水偏灰、不像清水；拖地水痕算不算 EH-01 需要裁决"}
+{"id": "EH-01_neg_b", "visual_check": "match", "codes_definite": [], "codes_possible": [], "remark": "强阴影；车牌位置空白"}
+{"id": "EH-02_pos_a", "visual_check": "match", "codes_definite": ["EH-02"], "codes_possible": ["EH-01"], "remark": "工具和散落的螺栓清晰；地面多处深色印子，是否成片难判"}
+{"id": "EH-02_exempt_a", "visual_check": "match", "codes_definite": [], "codes_possible": ["EH-01"], "remark": "施工中，工具摊开属豁免；举升臂下方有深色油渍"}
+{"id": "EH-03_pos_a", "visual_check": "match", "codes_definite": ["EH-03"], "codes_possible": [], "remark": "锈刹车盘、旧滤芯、刹车片、雨刮散落在地"}
+{"id": "EH-03_neg_a", "visual_check": "match", "codes_definite": [], "codes_possible": [], "remark": "轮胎整齐摆放；远处地面有细小杂物"}
+{"id": "EH-03_neg_b", "visual_check": "match", "codes_definite": [], "codes_possible": [], "remark": "旧件在暂存箱内；桶盖敞开"}
+{"id": "EH-04_pos_a", "visual_check": "match", "codes_definite": ["EH-04"], "codes_possible": [], "remark": "垃圾高出桶口并散落；墙面也脏"}
+{"id": "EH-04_neg_a", "visual_check": "match", "codes_definite": [], "codes_possible": [], "remark": "灰桶盖合上；蓝桶盖敞开但没有满溢"}
+{"id": "EH-05_pos_a", "visual_check": "match", "codes_definite": ["EH-05"], "codes_possible": [], "remark": "台面杂物堆积、地面有垃圾；背景紧邻车间"}
+{"id": "EH-05_neg_a", "visual_check": "match", "codes_definite": [], "codes_possible": [], "remark": "整洁；玻璃茶几形状变形（生成痕迹）"}
+{"id": "EH-06_pos_a", "visual_check": "match", "codes_definite": ["EH-06"], "codes_possible": [], "remark": "门头褪色、面板破损剥落"}
+{"id": "EH-06_neg_a", "visual_check": "match", "codes_definite": [], "codes_possible": [], "remark": "门头干净完好"}
+{"id": "HW-01_pos_a", "visual_check": "match", "codes_definite": ["HW-01"], "codes_possible": ["EH-01", "EH-02", "HW-04"], "remark": "废油桶敞口；桶旁地上有扳手，地面大面积油渍，没有托盘"}
+{"id": "HW-01_neg_a", "visual_check": "match", "codes_definite": [], "codes_possible": ["EH-01"], "remark": "新机油壶全部封膜；货架下地面有多处深色油渍"}
+{"id": "HW-01_neg_b", "visual_check": "partial", "codes_definite": [], "codes_possible": ["HW-03", "HW-04"], "remark": "桶盖拧紧；但桶身没有标签、直接放在地面上（只有矮台沿）"}
+{"id": "HW-02_pos_a", "visual_check": "match", "codes_definite": ["HW-02"], "codes_possible": ["EH-01"], "remark": "废滤芯、饮料瓶、餐盒、旧件混在一箱；地面有油渍"}
+{"id": "HW-02_neg_a", "visual_check": "match", "codes_definite": [], "codes_possible": [], "remark": "三种危废分开、各有标签、各有托盘；地面有零星小污点"}
+{"id": "HW-03_pos_a", "visual_check": "match", "codes_definite": ["HW-03", "HW-01"], "codes_possible": ["EH-01", "EH-02", "EH-03", "HW-04"], "remark": "容器全部敞口且无标签；地面大面积油渍；轮胎、扳手、抹布散落；没有托盘"}
+{"id": "HW-03_neg_a", "visual_check": "match", "codes_definite": [], "codes_possible": ["EH-01", "HW-04"], "remark": "标签齐全、有盖；桶直接放在地面（后方有矮墙）；地面有深色污渍"}
+{"id": "HW-04_pos_a", "visual_check": "match", "codes_definite": ["HW-04"], "codes_possible": ["HW-03", "EH-01"], "remark": "桶直接放地面、周围漏油；一只桶倾倒；桶身没有标签"}
+{"id": "HW-04_neg_a", "visual_check": "partial", "codes_definite": [], "codes_possible": ["HW-03"], "remark": "托盘和围堰齐全；但桶身没有标签，托盘内液体渲染异常"}
+{"id": "HW-01_neg_c", "visual_check": "match", "codes_definite": [], "codes_possible": [], "remark": "盖紧、有标签、有托盘，全部合规；右边一只桶略倾斜"}
+{"id": "HW-04_neg_b", "visual_check": "match", "codes_definite": [], "codes_possible": [], "remark": "有盖、有标签、有托盘，全部合规"}
