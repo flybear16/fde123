@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# 生成照片时留下的记录，里面只有本机路径，只留在本地
+mock-photos/logs/
+mock-photos/pilot/*.txt
