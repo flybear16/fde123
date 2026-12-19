@@ -1,0 +1,6 @@
+* [首页](/)
+* [实施手册](/handbook/)
+* [巡检案例](/case-study/01-环境卫生巡检一页纸案例.md)
+* [mock 照片集](/mock-photos/)
+* [资讯库](/news/)
+* [GitHub](https://github.com/flybear16/fde123)
