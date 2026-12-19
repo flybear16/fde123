@@ -66,7 +66,7 @@
 <body>
   <div id="app"></div>
   <script>
-    var EDIT_BRANCH = 'main'
+    var EDIT_BRANCH = 'docs/fde-materials'
 
     window.$docsify = {
       name: 'FDE 123',
@@ -108,8 +108,15 @@
       },
       plugins: [
         function(hook, vm) {
+          function newsEditTarget(file) {
+            var generatedIndex = /^news\/(README|by-step|by-tag|pillar-[^/]+)\.md$/
+            if (generatedIndex.test(file)) return 'scripts/build_news.py'
+            if (/^news\/[^/]+\.md$/.test(file)) return file.replace('news/', 'news/_src/')
+            return file
+          }
           hook.beforeEach(function (html) {
-            var url = 'https://github.com/flybear16/fde123/blob/' + EDIT_BRANCH + '/' + vm.route.file
+            var file = newsEditTarget(vm.route.file)
+            var url = 'https://github.com/flybear16/fde123/blob/' + EDIT_BRANCH + '/' + file
             return '[:memo: 编辑文档](' + url + ')\n\n' + html
           })
         }

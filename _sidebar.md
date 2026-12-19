@@ -30,3 +30,26 @@
 
 * **3. mock 照片集** :camera:
   * [照片集说明](/mock-photos/)
+
+* **4. FDE 资讯库** :newspaper:
+  * [说明与时间线](/news/)
+  * [按手册步骤](/news/by-step.md)
+  * [按标签](/news/by-tag.md)
+  * **栏目** :file_folder:
+    * [入门与学习](/news/pillar-intro.md)
+    * [公司与版图](/news/pillar-landscape.md)
+    * [岗位与招聘](/news/pillar-jobs.md)
+    * [方法论与实战](/news/pillar-method.md)
+    * [案例库](/news/pillar-cases.md)
+    * [数据与口径](/news/pillar-data.md)
+    * [工具与平台](/news/pillar-tools.md)
+    * [观点与争议](/news/pillar-debates.md)
+    * [垂直情报](/news/pillar-vertical.md)
+  * **常青页** :evergreen_tree:
+    * [常青页说明](/topics/)
+    * [术语对照](/topics/术语对照.md)
+    * [FDE 版图](/topics/FDE版图.md)
+    * [数据口径表](/topics/数据口径表.md)
+    * [争议：是不是高级外包](/topics/争议-是不是高级外包.md)
+    * [争议：能否规模化](/topics/争议-能否规模化.md)
+    * [争议：按人天还是按效果计费](/topics/争议-按人天还是按效果计费.md)
