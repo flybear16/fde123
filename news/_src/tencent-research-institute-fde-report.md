@@ -2,7 +2,7 @@
 title = "《前线共创，双向赋能：FDE 模式行业观察与实践》（腾讯研究院）"
 url = "https://cloud.tencent.com/developer/article/2721424"
 source = "腾讯云开发者社区（转载腾讯研究院报告介绍）"
-tier = "一手"
+tier = "二手"
 pillar = "方法论与实战"
 region = "国内"
 status = "已核实"

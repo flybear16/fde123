@@ -1,7 +1,7 @@
 +++
 title = "工信部《关于开展人工智能应用服务商培育专项行动的通知》"
 url = "https://gxj.gz.gov.cn/zw/zfxxgkml/xxgkml/qt/ghjh/content/post_10985532.html"
-source = "工业和信息化部办公厅"
+source = "工业和信息化部办公厅（广州市工信局网站转载全文）"
 tier = "一手"
 pillar = "公司与版图"
 region = "国内"

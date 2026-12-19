@@ -4,7 +4,7 @@
 
 | 项目 | 内容 |
 |---|---|
-| 原文 | [工业和信息化部办公厅](https://gxj.gz.gov.cn/zw/zfxxgkml/xxgkml/qt/ghjh/content/post_10985532.html) · 2026-08-31 |
+| 原文 | [工业和信息化部办公厅（广州市工信局网站转载全文）](https://gxj.gz.gov.cn/zw/zfxxgkml/xxgkml/qt/ghjh/content/post_10985532.html) · 2026-08-31 |
 | 栏目 | [公司与版图](pillar-landscape.md)，分组「是什么」 |
 | 层级 | 一手 · 国内 · 已核实 |
 | 对应 | 手册第 5 步：[第五步，扩大范围](../handbook/07-第五步-扩大范围.md) |

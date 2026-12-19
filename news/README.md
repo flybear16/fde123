@@ -9,7 +9,7 @@
 ## 怎么读
 
 - 条目只存链接、摘要和批注，不全文转载。看全文点条目页里的原文链接。
-- 层级：**一手**是当事公司或作者自己发布的；**二手**是媒体和第三方的转述；**仅供发现**是聚合站这类线索，溯源以后才算数。
+- 层级看链接指向的是什么：**一手**是原文本身，当事方自己发布的，或者政府网站、收录站全文转载的；**二手**是媒体和第三方的转述；**仅供发现**是聚合站这类线索，溯源以后才算数。
 - 状态：**待读**，只存了链接；**已摘要**，写了摘要，没打开原文核对；**待核实**，摘要里有数字或说法要回到原始出处核对；**已核实**，打开原文核对过。
 - 现在共 47 条：待读 6，已摘要 10，待核实 9，已核实 22。
 
@@ -34,7 +34,7 @@
 - **[硅谷最火的新岗位，划出了 AI 时代职场的斩杀线](2026-12-17-appso-fde-hottest-job.md)** · 2026-12-17 · APPSO（36氪经授权发布） · 已核实
 - **[腾讯、字节的 FDE 岗位挂在哪个职业类别下（据 APPSO）](2026-12-17-tencent-bytedance-fde-job-categories.md)** · 2026-12-17 · APPSO（36氪经授权发布） · 待核实
 - **[Forward deployed engineer interview questions (2026): the rounds, real questions and what a good answer covers](2026-12-10-aicodex-fde-interview-questions.md)** · 2026-12-10 · AI Codex · 已核实
-- **[Indeed：FDE 在招岗位一年从 643 个涨到 5330 个，涨约 729%（多家媒体转引）](indeed-fde-postings-643-to-5330.md)** · 2026-11-16 · IT 时报（转引 Indeed 数据） · 待核实
+- **[Indeed：FDE 在招岗位一年从 643 个涨到 5330 个，涨约 729%（多家媒体转引）](indeed-fde-postings-643-to-5330.md)** · 2026-11-16 · IT 时报（36氪经授权发布，转引 Indeed 数据） · 待核实
 - **[月薪最高 8 万元，FDE 为何如此抢手？](2026-11-16-it-times-fde-pricing.md)** · 2026-11-16 · IT 时报（36氪经授权发布） · 已核实
 - **[《前线部署工程（FDE）交付能力成熟度要求》技术规范正式发布](2026-11-11-caict-fde-delivery-capability-maturity.md)** · 2026-11-11 · 中国信通院鲸智社区 · 已核实
 - **[Palantir × General Mills：供应链决策系统 ELF（据数据猿报道）](palantir-general-mills-supply-chain.md)** · 2026-10-23 · 数据猿 · 待核实
@@ -44,7 +44,7 @@
 - **[What FDE means at OpenAI](openai-what-fde-means.md)** · 2026-10-22 · OpenAI · 已核实
 - **[Gartner 预测：到 2028 年 70% 的企业将放弃由供应商 FDE 模式构建的智能体 AI 应用](2026-09-29-gartner-70pct-abandon-vendor-fde-agents.md)** · 2026-09-29 · Gartner · 已核实
 - **[什么是 FDE？为什么它是 2026 年最吃香的角色？](2026-08-31-tencent-cloud-what-is-fde.md)** · 2026-08-31 · 腾讯云开发者社区（作者 AI拉呱） · 已摘要
-- **[工信部《关于开展人工智能应用服务商培育专项行动的通知》](2026-08-31-miit-ai-service-provider-notice.md)** · 2026-08-31 · 工业和信息化部办公厅 · 已核实
+- **[工信部《关于开展人工智能应用服务商培育专项行动的通知》](2026-08-31-miit-ai-service-provider-notice.md)** · 2026-08-31 · 工业和信息化部办公厅（广州市工信局网站转载全文） · 已核实
 - **[Forward Deployed Engineers and the future of software engineering](2026-07-01-latent-space-fdes-and-future-of-software-engineering.md)** · 2026-07-01 · Latent Space · 已摘要
 - **[FDE（前沿部署工程师）深度解析：AI 时代最火爆的新型技术人才](2026-05-27-tencent-cloud-fde-deep-dive.md)** · 2026-05-27 · 腾讯云开发者社区（作者鲲志说） · 已核实
 - **[MIT：95% 的企业生成式 AI 项目没有带来投资回报（据腾讯云开发者社区文章）](mit-95pct-genai-projects-no-roi.md)** · 2026-05-27 · 腾讯云开发者社区（作者鲲志说，引述 MIT 研究） · 待核实

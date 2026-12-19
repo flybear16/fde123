@@ -1,7 +1,7 @@
 +++
 title = "Indeed：FDE 在招岗位一年从 643 个涨到 5330 个，涨约 729%（多家媒体转引）"
 url = "https://m.36kr.com/p/4046888827894272"
-source = "IT 时报（转引 Indeed 数据）"
+source = "IT 时报（36氪经授权发布，转引 Indeed 数据）"
 tier = "二手"
 pillar = "数据与口径"
 region = "海外"
